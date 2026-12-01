@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 1000" role="img" aria-labelledby="title desc">
+<title id="title">Proceso del suero casero de limón en tres etapas</title>
+<desc id="desc">Agua y limón se preparan por separado, se mezclan con azúcar y sal y se obtienen 0.100 kilogramos de suero.</desc>
+<rect width="360" height="1000" fill="#fafdff"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#173c67">
+<text x="20" y="35" font-size="14" font-weight="700" fill="#397d2b">01 · CALENTAMIENTO DEL AGUA</text>
+<rect x="20" y="55" width="320" height="62" rx="7" fill="#fff" stroke="#97bdd7" stroke-width="2"/><text x="35" y="82" font-size="14">S₁ · Agua inicial</text><text x="35" y="104" font-size="17" font-weight="700">0.094474 kg</text>
+<path d="M180 117v27" stroke="#0759a3" stroke-width="3"/><path d="M174 138l6 9 6-9" fill="#0759a3"/>
+<rect x="20" y="149" width="320" height="61" rx="7" fill="#eaf4fb" stroke="#97bdd7" stroke-width="2"/><text x="35" y="177" font-size="17" font-weight="700">Calentar y enfriar</text><text x="35" y="198" font-size="13">Evaporación: 5 % del agua inicial</text>
+<path d="M180 210v24" stroke="#0759a3" stroke-width="3"/><path d="M174 229l6 9 6-9" fill="#0759a3"/>
+<rect x="20" y="240" width="154" height="68" rx="7" fill="#eef7fc" stroke="#97bdd7"/><text x="32" y="266" font-size="13">S₂ · Agua para mezclar</text><text x="32" y="291" font-size="16" font-weight="700">0.089750 kg</text>
+<rect x="186" y="240" width="154" height="68" rx="7" fill="#fff2e6" stroke="#e0ae78"/><text x="198" y="266" font-size="13">S₃ · Vapor</text><text x="198" y="291" font-size="16" font-weight="700">0.004724 kg</text>
+<text x="20" y="353" font-size="14" font-weight="700" fill="#397d2b">02 · EXTRACCIÓN DEL LIMÓN</text>
+<rect x="20" y="370" width="320" height="62" rx="7" fill="#fff" stroke="#97bdd7" stroke-width="2"/><text x="35" y="397" font-size="14">S₄ · Limón entero</text><text x="35" y="419" font-size="17" font-weight="700">0.010000 kg</text>
+<path d="M180 432v27" stroke="#0759a3" stroke-width="3"/><path d="M174 453l6 9 6-9" fill="#0759a3"/>
+<rect x="20" y="464" width="320" height="61" rx="7" fill="#eaf4fb" stroke="#97bdd7" stroke-width="2"/><text x="35" y="492" font-size="17" font-weight="700">Cortar y extraer jugo</text><text x="35" y="513" font-size="13">Rendimiento: 50 % del limón entero</text>
+<path d="M180 525v24" stroke="#0759a3" stroke-width="3"/><path d="M174 544l6 9 6-9" fill="#0759a3"/>
+<rect x="20" y="555" width="154" height="68" rx="7" fill="#eef7fc" stroke="#97bdd7"/><text x="32" y="581" font-size="13">S₅ · Jugo para mezclar</text><text x="32" y="606" font-size="16" font-weight="700">0.005000 kg</text>
+<rect x="186" y="555" width="154" height="68" rx="7" fill="#fff2e6" stroke="#e0ae78"/><text x="198" y="581" font-size="13">S₆ · Restos</text><text x="198" y="606" font-size="16" font-weight="700">0.005000 kg</text>
+<text x="20" y="668" font-size="14" font-weight="700" fill="#397d2b">03 · MEZCLADO</text>
+<rect x="20" y="685" width="320" height="111" rx="7" fill="#fff" stroke="#97bdd7" stroke-width="2"/><text x="35" y="711" font-size="14">Entradas al mezclado</text><text x="35" y="735" font-size="13">S₂ Agua · 0.089750 kg</text><text x="35" y="756" font-size="13">S₅ Jugo · 0.005000 kg</text><text x="35" y="777" font-size="13">S₇ Azúcar · 0.005000 kg   S₈ Sal · 0.000250 kg</text>
+<path d="M180 796v27" stroke="#0759a3" stroke-width="3"/><path d="M174 818l6 9 6-9" fill="#0759a3"/>
+<rect x="20" y="829" width="320" height="67" rx="7" fill="#e7f2dc" stroke="#397d2b" stroke-width="2"/><text x="35" y="855" font-size="15" font-weight="700">S₉ · Suero final</text><text x="35" y="880" font-size="18" font-weight="700">0.100000 kg</text>
+<path d="M20 928h320" stroke="#d7e5ef" stroke-width="2"/><text x="20" y="952" font-size="13" font-weight="700">Entradas: 0.109724 kg</text><text x="20" y="974" font-size="13" font-weight="700">Salidas: 0.109724 kg</text>
+</g></svg>

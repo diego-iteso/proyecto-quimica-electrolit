@@ -1,0 +1,36 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 640" role="img" aria-labelledby="title desc">
+<title id="title">Diagrama de flujo del suero casero de limón</title>
+<desc id="desc">Cuatro entradas pasan por calentamiento, extracción y mezclado. Las salidas son suero, vapor de agua y restos de limón. Base de 0.100 kilogramos de suero.</desc>
+<defs>
+  <marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0759a3"/></marker>
+  <marker id="b" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#bf6a20"/></marker>
+  <style>
+    text{font-family:"Segoe UI",Arial,sans-serif;fill:#173c67}.title{font-size:18px;font-weight:750}.mass{font-size:15px;font-weight:700}.minor{font-size:13px;fill:#4b6984}.node{fill:#fff;stroke:#97bdd7;stroke-width:2}.mix{fill:#e7f2dc;stroke:#397d2b;stroke-width:2}.w{fill:none;stroke:#0759a3;stroke-width:3}.loss{fill:none;stroke:#bf6a20;stroke-width:3}.lossbox{fill:#fff3e7;stroke:#e0ae78;stroke-width:2}
+  </style>
+</defs>
+<rect width="1120" height="640" fill="#fafdff"/>
+<text x="35" y="42" class="minor">S₁ · AGUA INICIAL</text><text x="35" y="65" class="mass">0.094474 kg</text>
+<path class="w" d="M190 85H282"/>
+<rect class="node" x="285" y="51" width="185" height="76" rx="8"/><text x="377" y="82" text-anchor="middle" class="title">01 · Calentar</text><text x="377" y="108" text-anchor="middle" class="minor">Evaporación: 5 %</text>
+<path class="w" d="M470 89H667V257H786"/>
+<text x="493" y="65" class="minor">S₂ · AGUA PARA MEZCLAR</text><text x="493" y="84" class="mass">0.089750 kg</text>
+<path class="loss" d="M377 127V182"/>
+<rect class="lossbox" x="293" y="188" width="168" height="65" rx="7"/><text x="377" y="214" text-anchor="middle" class="title">S₃ · Vapor</text><text x="377" y="238" text-anchor="middle" class="mass">0.004724 kg</text>
+<text x="35" y="327" class="minor">S₄ · LIMÓN ENTERO</text><text x="35" y="350" class="mass">0.010000 kg</text>
+<path class="w" d="M190 369H282"/>
+<rect class="node" x="285" y="332" width="185" height="76" rx="8"/><text x="377" y="363" text-anchor="middle" class="title">02 · Extraer jugo</text><text x="377" y="389" text-anchor="middle" class="minor">Rendimiento: 50 %</text>
+<path class="w" d="M470 370H786"/>
+<text x="540" y="346" class="minor">S₅ · JUGO</text><text x="540" y="393" class="mass">0.005000 kg</text>
+<path class="loss" d="M377 408V467"/>
+<rect class="lossbox" x="293" y="474" width="168" height="65" rx="7"/><text x="377" y="500" text-anchor="middle" class="title">S₆ · Restos</text><text x="377" y="524" text-anchor="middle" class="mass">0.005000 kg</text>
+<rect class="mix" x="790" y="227" width="178" height="160" rx="10"/><text x="879" y="272" text-anchor="middle" class="title">03 · Mezclar</text><text x="879" y="299" text-anchor="middle" class="minor">Agua + jugo</text><text x="879" y="320" text-anchor="middle" class="minor">+ azúcar + sal</text><text x="879" y="351" text-anchor="middle" class="minor">Sin pérdida</text>
+<path class="w" d="M968 307H1025"/>
+<rect class="mix" x="1028" y="270" width="82" height="77" rx="7"/><text x="1069" y="296" text-anchor="middle" class="minor">S₉</text><text x="1069" y="318" text-anchor="middle" class="minor">SUERO</text><text x="1069" y="338" text-anchor="middle" class="minor">0.100 kg</text>
+<text x="560" y="502" text-anchor="middle" class="minor">S₇ · AZÚCAR</text><text x="560" y="527" text-anchor="middle" class="mass">0.005000 kg</text><path class="w" d="M560 475V439H808V387"/>
+<text x="910" y="502" text-anchor="middle" class="minor">S₈ · SAL</text><text x="910" y="527" text-anchor="middle" class="mass">0.000250 kg</text><path class="w" d="M910 475V390"/>
+<g fill="#0759a3"><path d="M282 85l-10-6v12z"/><path d="M786 257l-10-6v12z"/><path d="M282 369l-10-6v12z"/><path d="M786 370l-10-6v12z"/><path d="M1025 307l-10-6v12z"/><path d="M808 387l-6 10h12z"/><path d="M910 390l-6 10h12z"/></g>
+<g fill="#bf6a20"><path d="M377 182l-6-10h12z"/><path d="M377 467l-6-10h12z"/></g>
+<path d="M34 580H1086" stroke="#d7e5ef" stroke-width="2"/>
+<text x="35" y="608" class="minor">ENTRADAS: 0.109724 kg</text><text x="570" y="608" text-anchor="middle" class="minor">SALIDAS: 0.100000 + 0.004724 + 0.005000 = 0.109724 kg</text>
+</svg>
+
